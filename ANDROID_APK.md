@@ -31,12 +31,12 @@ Como el entorno web de desarrollo no incluye Android SDK ni Gradle, ya se dejó 
 Requisitos: Node.js 20+, Java 21 y Android Studio.
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run build
-npm install --no-save @capacitor/core @capacitor/cli @capacitor/android
+npm install --no-save --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
 npx cap add android
 npx cap sync android
-cd android && ./gradlew assembleDebug
+cd android && ./gradlew assembleDebug --no-daemon
 ```
 
 El archivo generado quedará en:
